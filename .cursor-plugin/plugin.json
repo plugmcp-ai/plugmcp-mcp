@@ -1,0 +1,13 @@
+{
+  "name": "plugmcp",
+  "version": "0.1.4",
+  "description": "The MCP for MCPs. Search MCP servers and skills, compare them, and get the install config for Cursor, Claude, ChatGPT, and the other agents.",
+  "author": {
+    "name": "PlugMCP"
+  },
+  "homepage": "https://plugmcp.ai/directory-mcp",
+  "repository": "https://github.com/plugmcp-ai/plugmcp-mcp",
+  "license": "MIT",
+  "keywords": ["mcp", "mcp-directory", "cursor", "claude", "chatgpt"],
+  "logo": "logo.svg"
+}

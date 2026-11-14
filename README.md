@@ -38,6 +38,8 @@ The fastest path needs no install at all. The directory is a remote MCP server a
 https://plugmcp.ai/mcp-server
 ```
 
+The Cursor Marketplace plugin is `.cursor-plugin/plugin.json`. Its `mcp.json` points at that same URL. No key is stored in this repository. The server answers without one. A key is optional and lives only in the client that connects. See [API key](#api-key-optional).
+
 Use this package when your client only runs local (stdio) servers, or when you want the server in a lockfile.
 
 ### Claude Code
