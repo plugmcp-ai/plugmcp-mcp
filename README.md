@@ -1,4 +1,4 @@
-<p align="center">
+﻿<p align="center">
   <img src="logo.svg" alt="PlugMCP" width="96" />
 </p>
 
@@ -18,6 +18,7 @@
   <a href="https://registry.modelcontextprotocol.io/v0/servers?search=ai.plugmcp"><img src="https://img.shields.io/badge/MCP_Registry-ai.plugmcp%2Fdirectory-34D399?style=flat-square" alt="MCP Registry" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-F2EFE9?style=flat-square" alt="MIT" /></a>
   <a href="https://github.com/plugmcp-ai/plugmcp-mcp/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/plugmcp-ai/plugmcp-mcp/ci.yml?style=flat-square&label=ci" alt="CI" /></a>
+  <a href="https://glama.ai/mcp/servers/@plugmcp-ai/plugmcp-mcp"><img src="https://glama.ai/mcp/servers/@plugmcp-ai/plugmcp-mcp/badge" alt="Glama Score" height="20" /></a>
 </p>
 
 ## Ask your agent
