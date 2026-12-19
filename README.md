@@ -21,6 +21,8 @@
   <a href="https://glama.ai/mcp/servers/@plugmcp-ai/plugmcp-mcp"><img src="https://glama.ai/mcp/servers/@plugmcp-ai/plugmcp-mcp/badge" alt="Glama Score" height="20" /></a>
 </p>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-plugmcp-ai-plugmcp-mcp-fbc1da5f/badge.svg)](https://www.tensorblock.co/mcp/servers/github-plugmcp-ai-plugmcp-mcp-fbc1da5f)
+
 ## Ask your agent
 
 Once it is connected, ask in plain words:
